@@ -2,9 +2,9 @@ column_name,data_type,description,source,transformation_or_derivation,notes_or_c
 movieId,int64,unique identifier for each movie.,movies_metadata.csv,No change; used as the primary key for each movie per row,should be unique and non-missing
 title,str,The title of each movie.,movies_metadata.csv,No change,used to identify movies
 original_language,str,The original language of each movie.,movies_metadata.csv,No change,"stored as short language codes, ex: en or fr"
-release_year,int32,The release year of each movie.,movies_metadata.csv,No change,useful to analyze ratings over time
+release_year,int64,The release year of each movie.,movies_metadata.csv,No change,useful to analyze ratings over time
 runtime,float64,The runtime of each movie in minutes.,movies_metadata.csv,changed zero values to missing,20 movies had zero runtime
-budget,float64,The budget of each movie in US dollars.,movies_metadata.csv,changed zero values to missing,some movies had zero budget and treated as unreported
+budget,int64,The budget of each movie in US dollars.,movies_metadata.csv,changed zero values to missing,some movies had zero budget and treated as unreported
 revenue,float64,The revenue of each movie in US dollars.,movies_metadata.csv,changed zero values to missing,some movies had zero revenue and treated as unreported
 popularity,float64,The popularity score of each movie.,movies_metadata.csv,No change,higher values indicate more popular movies
 genres_list,str,The list of genres for each movie.,movies_metadata.csv,No change,missing for 35 movies
